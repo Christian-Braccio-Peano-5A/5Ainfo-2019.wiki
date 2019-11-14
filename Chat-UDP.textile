@@ -1,0 +1,37 @@
+[OBIETTIVO]
+
+L'obiettivo del progetto originale è quello di simulare una chat virtuale di gruppo. Tale codice dovrà basarsi sulla più popolare applicazione di messaggistica chiamata "WhatsApp".
+
+***
+[REALIZZAZIONE]
+
+Per realizzare il progetto è necessario creare un server (che verrà aperto successivamente da un host al momento del collegamento) e utilizzare una struttura **multi-threading**, che permetterà l'accesso al server da parte di uno o più client dove potranno inviare messaggi contemporaneamente.
+Il sistema di connessioni e di trasferimento dei dati (nel nostro caso "messaggi") dovrà basarsi sul protocollo UDP (User Datagram Protocol).
+
+
+***
+[CONTENUTI]
+
+Le parti di codice utilizzate, riguardante l'ambiente server/client, sono:
+# Thread: necessario per il sistema multi-threading
+# InetAddress: che serve per presentare l'indirizzo IP
+# DatagramPacket: definisce il pacchetto che dovrà essere inviato e contiene i byte del pacchetto
+# DatagramSocket: è necessario per stabilire la connessione tra un server ed un client
+# HashMap: utilizzato per memorizzare i vari client connessi al server
+
+***
+[RICHIESTE]
+
+Le richieste sono:
+ * Interfaccia grafica (user friendly possibilmente, ciò vale a dire che l'interfaccia dev'essere accessibile o facile da   utilizzare per tutti i tipi di utenti)
+ * Possibilità di lettura degli ultimi 10 messaggi
+ * Possibilità, ad ogni client, di aggiungere un nome identificativo
+Le direttive accolte dall'insegnante ci inoltrano su un piano di modifica del codice, dove tali modifiche richiedono la possibilità di vedere la chat di gruppo non più attraverso il terminale ma tramite un'interfaccia grafica. Inoltre dev'essere possibile, per un client che stabilisce la connessione durante la comunicazione, rileggere gli ultimi dieci messaggi inviati dagli altri client. Infine ogni client dovrà avere la possibilità di aggiungere un nome identificativo, in questo modo è possibile capire chi ha inviato un determinato messaggio (altrimenti la chat sarebbe confusionale perché sarebbe piena di messaggi senza capire chi li ha inviati).
+
+***
+[]
+
+
+
+
+
